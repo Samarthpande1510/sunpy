@@ -1,0 +1,1 @@
+Reading a FITS file with ``memmap=True`` now emits a warning for each image that cannot be memory mapped. Images that need to be scaled are now loaded into RAM instead of being skipped.
